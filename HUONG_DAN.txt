@@ -1,0 +1,24 @@
+﻿ĐỘ PHÂN GIẢI 1024x768 - KIẾM THẾ OFFLINE
+========================================
+
+Cài đặt: thoát game, chép thư mục "client" ở đây vào C:\KiemThe_Offline,
+chọn "Thay thế" khi Windows hỏi.
+
+Vào game 1024x768: bấm đúp C:\KiemThe_Offline\client\VaoGame_1024x768.bat
+Độ phân giải khác: vào bằng KTTool như cũ.
+
+Nội dung:
+  client\VaoGame_1024x768.bat, VaoGame_1024x768.ps1
+      Mở game ở 1024x768. Tạm đổi UiMode=c thành b trong config.ini lúc mở game,
+      rồi trả config.ini về nguyên bản (KTTool vẫn chạy 1280x720 như cũ).
+      Không đóng cửa sổ PowerShell thu nhỏ trước khi game hiện lên.
+
+  client\ui\001b\wndconfig.ini, client\ui\001b\window\selplayer.ini
+      Bố cục màn chọn nhân vật cho chế độ 1024x768 (chế độ "b").
+
+  client\interface\KTSuaViTri\ (plugincfg.ini, KTSuaViTri.lua)
+      Ở 800x600 và 1024x768: kéo thanh công cụ bên phải về trong màn hình.
+      Ở 1280x720 trở lên không làm gì.
+
+Gỡ bỏ: xoá các file trên trong C:\KiemThe_Offline\client (wndconfig.ini và
+selplayer.ini trong ui\001b là file thêm mới, xoá đi game dùng lại bản trong pak).
